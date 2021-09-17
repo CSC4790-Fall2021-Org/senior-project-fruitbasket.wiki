@@ -4,4 +4,4 @@
 
 ## 09.17.2021 
 
-Did some stuff.
+-Worked on the basic UI layout of the fruit basket group section. And also worked on setting up the REST API in express/node using the firebase database that mason set up. Did not get the rest api deploy to work to test with postman yet but will put more time into it next week
