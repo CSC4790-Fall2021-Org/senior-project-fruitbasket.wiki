@@ -5,3 +5,7 @@ This week we did research on ui and we decided our tech stack. I made a firebase
 ## 09.17.2021
 
 I am working on the profile page and I also made the app.js. I am struggling a bit with firebase so I have some stackoverflow questions open. I'm working on a basic CRUD with a simple UI for the profile page.
+
+## 09.23.2021
+
+This week I did a lot of css and bootstrap, which is not fun. I have sorta cemented the UI so we can finally work on the back-end. I also kept trying to find .svg images of fruits and it is very hard to find some that are free. We had some trouble with firebase so we're not going to use that anymore. We'll prolly switch to a mongo with an asp.net backend.
