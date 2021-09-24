@@ -5,3 +5,7 @@
 ## 09.17.2021 
 
 -Worked on the basic UI layout of the fruit basket group section. And also worked on setting up the REST API in express/node using the firebase database that mason set up. Did not get the rest api deploy to work to test with postman yet but will put more time into it next week
+
+## 09.24.2021 
+
+-I worked on the fruit basket portion and added a routing feature between the fruit basket list and group message of a basket. I also added a basic card that we will be using for the people who liked you page. In addition we will be switching over from express to .net. I have started the .NET stuff but have not pushed it yet. 
