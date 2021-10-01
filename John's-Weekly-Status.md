@@ -9,3 +9,6 @@
 ## 09.24.2021 
 
 -I worked on the fruit basket portion and added a routing feature between the fruit basket list and group message of a basket. I also added a basic card that we will be using for the people who liked you page. In addition we will be switching over from express to .net. I have started the .NET stuff but have not pushed it yet. 
+
+## 10.1.2021
+-I set up the .NET MVC backend. I finished the models and will now begin working on the controllers so we can start locally testing web requests with our project. Will also need to connect to the db that malik has been working on. 
