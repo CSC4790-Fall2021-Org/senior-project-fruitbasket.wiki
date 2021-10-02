@@ -14,3 +14,8 @@ Next week we plan to work on our assigned tasks, mine being the database
 This week I began the implementation of the design for the database.
 
 Next I plan to finish the implementation and in addition to this we plan to work on the backend for the website
+
+## 10.1.21
+This week I finished the database.
+
+Next week we plan to work on connecting the database with the site and in addition to this work on the functionality of the the front end and begin working on the back end.
