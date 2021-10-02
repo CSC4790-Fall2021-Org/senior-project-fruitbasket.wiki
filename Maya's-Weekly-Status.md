@@ -7,3 +7,6 @@ We made the react app and I got it up and running locally. I started working on 
 
 ## 09.24.2021
 This week most the time was spent on making a presentable front end for the sprint presentation. I worked primarily on the explore page and helped build the profiles viewing aspect of the page. I also made the onclick function that when we have real data will allow it so when you like or pass on someone it will bring up the next potential profile. Currently the function just brings up the yosemite profile. I have also had many react problems that will hopefully be resolved soon.
+
+## 10.01.2021
+During this week I fixed my react problems by having John send me his package.json which cleared up my hook issues. I worked mostly on the front end more specifically the explore page. I made a new folder to put it all together since it was getting confusing. I made the individual profile a separate component that now sets the state so it can be updated as more profiles are added. I also made a group profile so we have a way to view fruitbaskets while swiping. 
