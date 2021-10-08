@@ -12,3 +12,6 @@
 
 ## 10.1.2021
 -I set up the .NET MVC backend. I finished the models and will now begin working on the controllers so we can start locally testing web requests with our project. Will also need to connect to the db that malik has been working on. 
+
+## 10.7.2021
+-Tbh did not do much at all. Had two midterms on Wednesday and a project due Thursday. Over break my goal is to get the backend fully running to at least be able to pull profile data. 
