@@ -10,3 +10,6 @@ This week most the time was spent on making a presentable front end for the spri
 
 ## 10.01.2021
 During this week I fixed my react problems by having John send me his package.json which cleared up my hook issues. I worked mostly on the front end more specifically the explore page. I made a new folder to put it all together since it was getting confusing. I made the individual profile a separate component that now sets the state so it can be updated as more profiles are added. I also made a group profile so we have a way to view fruitbaskets while swiping. 
+
+##10.08.2021
+This week did not go great because of midterms so I did not have much time. I did do some work on making all our different profiles have props instead of static states. Also my react broke again after someone pushed an update but this time copying package jsons did not work so I will need to figure that out over break.
