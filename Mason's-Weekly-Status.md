@@ -13,3 +13,7 @@ This week I did a lot of css and bootstrap, which is not fun. I have sorta cemen
 ## 10.01.2021
 
 This week I watched a lot of tutorials on dotnet and I practiced connecting to restf apis. I also worked on filling out the front end like the profile, and I am also working on the UI. After that we can work on auth. 
+
+## 10.08.2021
+
+Spent some times looking at ways to manage tons of data, graphql vs rest and other stuff. Looking towards microservices. Did some practice regarding routes and api requests. Used Jsonplaceholder, for fake rest api requests. Worked on profile.
