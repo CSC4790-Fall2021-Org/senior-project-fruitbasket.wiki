@@ -19,3 +19,6 @@ Next I plan to finish the implementation and in addition to this we plan to work
 This week I finished the database.
 
 Next week we plan to work on connecting the database with the site and in addition to this work on the functionality of the the front end and begin working on the back end.
+
+## 10.8.21
+I did not get to get much work in as a result of being busy with mid-terms. Nextw eek i plan to figure out how to get more done witht he backend.
