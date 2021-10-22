@@ -20,4 +20,4 @@ Spent some times looking at ways to manage tons of data, graphql vs rest and oth
 
 ## 10.22.2021
 
-We setup Azure and created an API. I setup portions of the front end with GET requests. I made some ideas on how I want to manipulate the explore page to not repeat profiles. 
+We setup Azure and created an API. I setup portions of the front end with GET requests. I made some ideas on how I want to manipulate the explore page to not repeat profiles. I made a basic way to update certain profiles.
