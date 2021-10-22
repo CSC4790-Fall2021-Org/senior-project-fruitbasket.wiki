@@ -13,3 +13,6 @@ During this week I fixed my react problems by having John send me his package.js
 
 ## 10.08.2021
 This week did not go great because of midterms so I did not have much time. I did do some work on making all our different profiles have props instead of static states. Also my react broke again after someone pushed an update but this time copying package jsons did not work so I will need to figure that out over break.
+
+## 10.22.21
+This week we primarily focused on getting the database set up, so I worked on getting the front end to match all the different tables we set up since originally all the different profiles and stuff just had random fields. I also made the different profiles have props instead of just states since it will make it easier to input specific profiles.
