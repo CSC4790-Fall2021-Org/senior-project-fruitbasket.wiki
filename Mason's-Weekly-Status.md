@@ -17,3 +17,7 @@ This week I watched a lot of tutorials on dotnet and I practiced connecting to r
 ## 10.08.2021
 
 Spent some times looking at ways to manage tons of data, graphql vs rest and other stuff. Looking towards microservices. Did some practice regarding routes and api requests. Used Jsonplaceholder, for fake rest api requests. Worked on profile.
+
+## 10.22.2021
+
+We setup Azure and created an API. I setup portions of the front end with GET requests. I made some ideas on how I want to manipulate the explore page to not repeat profiles. 
