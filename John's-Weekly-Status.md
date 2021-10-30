@@ -17,4 +17,7 @@
 -Tbh did not do much at all. Had two midterms on Wednesday and a project due Thursday. Over break my goal is to get the backend fully running to at least be able to pull profile data. 
 
 ## 10.21.2021
--I mainly worked on the rest api. I got it connected to the database that Malik made and pushed the rest api to azure. Got basic endpoints working and also adjusted the front end messages and fruit basket section to use a messaging library 
+-I mainly worked on the rest api. I got it connected to the database that Malik made and pushed the rest api to azure. Got basic endpoints working and also adjusted the front end messages and fruit basket section to use a messaging library
+
+## 10.29.2021
+-I worked on troubleshooting issues with having the separate git branches for the front end and back end. Also started working on controllers for the rest of the models 
