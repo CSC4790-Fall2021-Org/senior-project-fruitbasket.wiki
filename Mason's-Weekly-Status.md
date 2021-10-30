@@ -21,3 +21,7 @@ Spent some times looking at ways to manage tons of data, graphql vs rest and oth
 ## 10.22.2021
 
 We setup Azure and created an API. I setup portions of the front end with GET requests. I made some ideas on how I want to manipulate the explore page to not repeat profiles. I made a basic way to update certain profiles.
+
+## 10.29.2021
+
+This week I was working on the explore page so that I can figure out how to select randomly from a pool of unswiped profiles. I'm still not sure but I have been doing a bit of research and looking at different pieces of code. I am also trying to better structure the code I have now, because I haven't used best practice so far.
