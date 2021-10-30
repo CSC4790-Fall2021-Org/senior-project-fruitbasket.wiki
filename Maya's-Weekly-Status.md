@@ -16,3 +16,6 @@ This week did not go great because of midterms so I did not have much time. I di
 
 ## 10.22.21
 This week we primarily focused on getting the database set up, so I worked on getting the front end to match all the different tables we set up since originally all the different profiles and stuff just had random fields. I also made the different profiles have props instead of just states since it will make it easier to input specific profiles.
+
+## 10.29.21
+This week I worked on getting new features for the front end working like expanding the explore page to filter through the different profiles in database we added last week. It is taking a little longer because I have never really worked with databases but I am figuring out all the different commands.
