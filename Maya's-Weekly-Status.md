@@ -19,3 +19,6 @@ This week we primarily focused on getting the database set up, so I worked on ge
 
 ## 10.29.21
 This week I worked on getting new features for the front end working like expanding the explore page to filter through the different profiles in database we added last week. It is taking a little longer because I have never really worked with databases but I am figuring out all the different commands.
+
+## 11.05.21
+This week I worked on adding filters to the explore page so when we have enough data added to our database it will filter through the potential profiles to find the ones that meet the users wishes. I'm starting with basic filters like age min and maxes, where the users are located, and what type of relationship the user wants. It's not completely done but it's getting there.
