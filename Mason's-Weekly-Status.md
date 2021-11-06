@@ -25,3 +25,7 @@ We setup Azure and created an API. I setup portions of the front end with GET re
 ## 10.29.2021
 
 This week I was working on the explore page so that I can figure out how to select randomly from a pool of unswiped profiles. I'm still not sure but I have been doing a bit of research and looking at different pieces of code. I am also trying to better structure the code I have now, because I haven't used best practice so far.
+
+## 11.5.2021
+
+This week I've been working on authentication by using some JWT tokens. I think I've always used libraries like Passport in express and stuff in the past, so this has been pretty tough. Hopefully, I should finish this soon, I just need some more familiarity with dotnet.
