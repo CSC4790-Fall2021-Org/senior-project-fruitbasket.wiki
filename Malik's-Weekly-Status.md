@@ -22,3 +22,8 @@ Next week we plan to work on connecting the database with the site and in additi
 
 ## 10.8.21
 I did not get to get much work in as a result of being busy with mid-terms. Nextw eek i plan to figure out how to get more done witht he backend.
+
+## 11.5.21
+Began working on the backend and specifically the connection of the rest of the model classes and controllers to the specific tables in the database.
+
+In the next week I plan to finish this and continue to work on the back end or the front end if needed.
