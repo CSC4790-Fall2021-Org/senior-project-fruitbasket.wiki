@@ -22,3 +22,6 @@ This week I worked on getting new features for the front end working like expand
 
 ## 11.05.21
 This week I worked on adding filters to the explore page so when we have enough data added to our database it will filter through the potential profiles to find the ones that meet the users wishes. I'm starting with basic filters like age min and maxes, where the users are located, and what type of relationship the user wants. It's not completely done but it's getting there.
+
+## 11.11.21
+This week I worked on actually building the filter components on the explore page. I made separate ones for both the individuals and the baskets as a whole. For the categories like gender and interests for outcomes of the relationship I made a checkbox system that stores which ones the user has selected in an array that will be stored in the database for every time the user either changes something or reopens the website. I also was working on the age range but I can't get the multi range slider to actually work, only the single value shows up so I will continue to work on that.
