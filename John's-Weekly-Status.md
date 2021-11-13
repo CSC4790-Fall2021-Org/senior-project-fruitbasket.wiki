@@ -21,3 +21,6 @@
 
 ## 10.29.2021
 -I worked on troubleshooting issues with having the separate git branches for the front end and back end. Also started working on controllers for the rest of the models 
+
+## 11.12.2021
+-Worked on adding more of the core functionality, such as basket invite feature, mainly on the front end with react. Also added functionality for inviting current matches to existing baskets
