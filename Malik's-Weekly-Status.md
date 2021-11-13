@@ -27,3 +27,8 @@ I did not get to get much work in as a result of being busy with mid-terms. Next
 Began working on the backend and specifically the connection of the rest of the model classes and controllers to the specific tables in the database.
 
 In the next week I plan to finish this and continue to work on the back end or the front end if needed.
+
+## 11.12.21
+Continued work on connecting the Model and Controller classes in the api to the tables for the database in order for us to be able to move away from hard coding information and gain ability to dynamically add and delete information from the database through the website.
+
+In the upcoming week we will finish this connection and work on more of the back end and its efficiency. We will also work on adding pictures tot he database using the Base 64 conversion mentioned during the last sprint.
