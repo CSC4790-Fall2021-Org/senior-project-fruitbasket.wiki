@@ -33,3 +33,7 @@ This week I've been working on authentication by using some JWT tokens. I think 
 ## 11.12.2021
 
 This week I setup a login page, with a post call for the ability to create a class. I am also working on a function to be able to switch the user_ids that one can see so that we can view messages. This weekend we're going to meet to simplify the structure of the baskets to make it a more feasible structure. I will also work on the explore page a bit to make it more functional.
+
+## 11.19.2021
+
+This week I was working on the poster that we needed to do. I was also working on more features that could be cool, I worked on the login page, so that it would work with the http requests. I also worked on the profile page. We're working on simplifying the algorithm for matching to get it functional.
