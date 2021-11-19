@@ -25,3 +25,6 @@ This week I worked on adding filters to the explore page so when we have enough 
 
 ## 11.11.21
 This week I worked on actually building the filter components on the explore page. I made separate ones for both the individuals and the baskets as a whole. For the categories like gender and interests for outcomes of the relationship I made a checkbox system that stores which ones the user has selected in an array that will be stored in the database for every time the user either changes something or reopens the website. I also was working on the age range but I can't get the multi range slider to actually work, only the single value shows up so I will continue to work on that.
+
+## 11.19.21
+This week I have been working on getting the API calls to work on certain features so we have better functionality. I have also been working on the poster for the fair. We also wrote the abstract and are starting the slides.
