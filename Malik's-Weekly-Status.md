@@ -32,3 +32,6 @@ In the next week I plan to finish this and continue to work on the back end or t
 Continued work on connecting the Model and Controller classes in the api to the tables for the database in order for us to be able to move away from hard coding information and gain ability to dynamically add and delete information from the database through the website.
 
 In the upcoming week we will finish this connection and work on more of the back end and its efficiency. We will also work on adding pictures tot he database using the Base 64 conversion mentioned during the last sprint.
+
+## 11.19.21
+We worked on the poster and abstract for the presentation and ha discussions on some ways we can be more efficient with the functionality of the website. Also continued work on the connection of the API to the backend. 
