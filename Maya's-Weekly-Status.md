@@ -28,3 +28,6 @@ This week I worked on actually building the filter components on the explore pag
 
 ## 11.19.21
 This week I have been working on getting the API calls to work on certain features so we have better functionality. I have also been working on the poster for the fair. We also wrote the abstract and are starting the slides.
+
+## 11.26.21
+This week I have been primarily focusing on preparing everything for the final presentation. We made the poster and have been working on finalizing the slides. The majority of the time was going through the project and making everything professional, so no more shrek to allow us to get screenshots for the poster. We have been continuing to attempt to add more functionality but with break there wasn't much time.
