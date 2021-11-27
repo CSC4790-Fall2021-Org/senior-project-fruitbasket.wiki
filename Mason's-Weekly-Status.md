@@ -37,3 +37,7 @@ This week I setup a login page, with a post call for the ability to create a cla
 ## 11.19.2021
 
 This week I was working on the poster that we needed to do. I was also working on more features that could be cool, I worked on the login page, so that it would work with the http requests. I also worked on the profile page. We're working on simplifying the algorithm for matching to get it functional.
+
+## 11.26.2021
+
+This week we were working on the final presentation and the materials around that. I also did the abstract and worked on the final poster. I have continued to work on the explore page and I am considering changing the database schema to simplify it. 
