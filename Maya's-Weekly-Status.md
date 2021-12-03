@@ -31,3 +31,6 @@ This week I have been working on getting the API calls to work on certain featur
 
 ## 11.26.21
 This week I have been primarily focusing on preparing everything for the final presentation. We made the poster and have been working on finalizing the slides. The majority of the time was going through the project and making everything professional, so no more shrek to allow us to get screenshots for the poster. We have been continuing to attempt to add more functionality but with break there wasn't much time.
+
+## 12.2.21
+This week I have been finalizing the project. We had a lot of issues with our database ending our subscriptions but it was able to get back up and running, which is great. I have been making sure all the get requests I make on the explore page work well, so I can swipe through different potential matches through api calls. I added pictures to the fruitbasket profiles so it is more clear what is happening. We also worked on getting our presentation ready and cleaning up our app for demo.
