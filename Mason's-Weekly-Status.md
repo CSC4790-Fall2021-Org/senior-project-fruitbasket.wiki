@@ -41,3 +41,7 @@ This week I was working on the poster that we needed to do. I was also working o
 ## 11.26.2021
 
 This week we were working on the final presentation and the materials around that. I also did the abstract and worked on the final poster. I have continued to work on the explore page and I am considering changing the database schema to simplify it. 
+
+## 12.3.2021
+
+This week we were working on a lot. Our azure subscription ended because it was the free trial and not the student subscription, so we had to transfer and recreate it. I made a profile selector on the profile page. This would make it more interesting for the demo. After that, I did some put requests to add more sample data. We connected the explore page to the api.
